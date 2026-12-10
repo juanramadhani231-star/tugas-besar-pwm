@@ -44,8 +44,7 @@ Seluruh antarmuka dibangun murni menggunakan **HTML dan CSS native** tanpa berga
 | **Jenis Proyek** | Tugas Besar |
 | **Studi Kasus** | Suraloka Interactive Zoo, Kaliurang, Yogyakarta |
 | **Teknologi Utama** | HTML5 Native & CSS3 Native |
-| **Nama Pengembang** | Juan Pria Ramadhani |
-| **NIM** | 5250411048 |
+| **Tim Pengembang** | Kelompok 2 |
 | **Program Studi** | Informatika — Universitas Teknologi Yogyakarta |
 
 ---
